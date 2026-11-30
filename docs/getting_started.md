@@ -14,7 +14,7 @@ To request an account, click here [ServiceNow](https://fermi.servicenowservices.
 - Search for Fermi Data Platform in the pop up window and click add.
 - Click submit. Note that the submission can take up to 5 minutes to process. After submitting, wait a few minutes before checking the status of the request.
 
-Approval can take anywhere from a few hours to a few weeks. Once approved, you will be a member of Fermi Data Platform affiliation and the local `amsc` VO.
+Approval can take anywhere from a few hours to a few weeks. Once approved, you will have Fermi Data Platform affiliation and membership in the local `amsc` VO.
 
 You will receive an email once your affiliation request has been approved. Approval of the affiliation is only the first step. You must also be granted an affiliation role before you can access FDP resources.
 
